@@ -1,266 +1,213 @@
-# Awesome-Veterinary-Practice-Management
+# 🐾 Awesome Veterinary Practice Management [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/ishandutta2007/Awesome-Awesome-Awesome)
+
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Veterinary Practice Management Banner" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a> <a href="https://github.com/ishandutta2007/Awesome-Veterinary-Practice-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Veterinary-Practice-Management?style=flat-square&logo=github&color=gold" alt="Stars" /></a> <a href="https://github.com/ishandutta2007/Awesome-Veterinary-Practice-Management/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Veterinary-Practice-Management?style=flat-square&logo=github&color=blue" alt="Forks" /></a> <a href="https://github.com/ishandutta2007/Awesome-Veterinary-Practice-Management/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg?style=flat-square" alt="License" /></a> <a href="https://github.com/ishandutta2007/Awesome-Veterinary-Practice-Management/pulls"><img src="https://img.shields.io/badge/PRs-Welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a> <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+---
+
+## 🌟 Overview & Veterinary Technology Ecosystem
+
+A carefully curated, comprehensive directory and knowledge base of **Veterinary Practice Information Management Systems (PIMS)**, **Veterinary Electronic Medical Records (EMR)**, **Veterinary Hospital Information Systems (HIS)**, **SOAP Record Engines**, **Pet Clinic Software**, **Animal Shelter & Rescue Management**, and **Veterinary Workflow Automation**.
+
+Whether you are a veterinary surgeon, hospital director, practice manager, animal health researcher, clinical developer, or health-tech founder, this repository delivers in-depth analysis across both commercial enterprise SaaS software and self-hostable open-source veterinary systems.
+
+> **Keywords / SEO:** *Veterinary Practice Management Software, Veterinary PIMS, Veterinary EMR, Veterinary EHR, Animal Hospital Software, Pet Clinic Management, SOAP Medical Records, Veterinary Billing, Veterinary Pharmacy Inventory, Animal Shelter Software, Veterinary Telemedicine, FHIR R4 Veterinary Interoperability, Open-Source Veterinary EMR, Veterinary PACS DICOM, Veterinary AI Scribe.*
+
+---
+
+## 📑 Table of Contents
+
+- [🐾 Awesome Veterinary Practice Management](#-awesome-veterinary-practice-management-)
+  - [🌟 Overview & Veterinary Technology Ecosystem](#-overview--veterinary-technology-ecosystem)
+  - [📑 Table of Contents](#-table-of-contents)
+  - [🏥 SaaS & Commercial Cloud Practice Management Systems](#-saas--commercial-cloud-practice-management-systems)
+  - [💻 Open-Source GitHub Projects](#-open-source-github-projects)
+    - [🚀 Complete Practice Management & Clinical Systems](#-complete-practice-management--clinical-systems)
+    - [🩺 Specialized Veterinary Tools, AI & Clinical NLP](#-specialized-veterinary-tools-ai--clinical-nlp)
+    - [🏗️ Foundational Open-Source Healthcare & ERP Building Blocks](#️-foundational-open-source-healthcare--erp-building-blocks)
+  - [🏛️ Recommended Open-Source Veterinary Architecture Stack](#️-recommended-open-source-veterinary-architecture-stack)
+  - [📈 Star History](#-star-history)
+  - [🤝 How to Contribute](#-how-to-contribute)
+  - [⚖️ Disclaimer](#️-disclaimer)
+
+---
+
+## 🏥 SaaS & Commercial Cloud Practice Management Systems
+
+The commercial veterinary practice software landscape includes market-leading platforms providing integrated medical charting, appointment scheduling, diagnostic laboratory workflows, pharmacy management, client portals, and payment processing.
+
+The table below is sorted in descending order by **Company Scale (Annual Revenue / Valuation / Market Capitalization)**:
+
+| Product | Company Scale (Revenue / Valuation) | Description | Pricing (Starting Tier) | Free Tier / Free Trial Limits |
+| :--- | :--- | :--- | :--- | :--- |
+| **NaVetor** | **~$6.5B Revenue / ~$3.0B Market Cap** *(Patterson Companies - NASDAQ: PDCO)* | Cloud veterinary practice-management platform designed around veterinary workflows including scheduling, patient records, SOAP notes, billing, inventory, reminders and reporting. | Starts at $129 – $200/month (1–3 users base tier; $0/month when bundled with qualifying Patterson payment processing) | 15-day free trial with full feature access and cloud onboarding (no credit card required); no free-forever plan |
+| **Covetrus AVImark** | **~$4.6B Revenue / ~$4.0B Valuation** *(Covetrus / CD&R)* | Veterinary practice-management system supporting patient records, scheduling, treatment plans, billing, inventory, reminders and general practice workflows. | Starts at ~$169/month (or ~$3,000–$5,000 upfront software license + monthly support) | No free-forever plan; Free guided demo only (0-day self-serve trial, custom practice consultation provided) |
+| **Covetrus Pulse** | **~$4.6B Revenue / ~$4.0B Valuation** *(Covetrus / CD&R)* | Cloud-oriented veterinary practice-management ecosystem from Covetrus integrating clinical, administrative and practice-management workflows into a single vOS. | Starts at ~$250 – $350/month (base cloud vOS subscription tier per practice) | No free-forever plan; Free guided workflow demo and tailored migration assessment (0-day self-serve trial) |
+| **ImproMed** | **~$4.6B Revenue / ~$4.0B Valuation** *(Covetrus / CD&R)* | Veterinary practice-management technology associated with Covetrus, supporting complex clinical and operational workflows for multispecialty veterinary hospitals. | Starts at ~$5,000 one-time base license + ~$150–$300/month support & maintenance package | No free-forever plan; Free guided sales demonstration and architectural walkthrough (0-day self-serve trial) |
+| **IDEXX Cornerstone** | **~$4.4B Revenue / ~$40B+ Market Cap** *(IDEXX Laboratories - NASDAQ: IDXX)* | Established veterinary practice-management platform combining electronic medical records, scheduling, billing, inventory, reporting and seamless integration with IDEXX diagnostic and lab services. | Starts at ~$420/month (base package per DVM / on-premise license + support) | No free-forever plan; Free guided demo only (0-day self-serve trial for core PIMS; 15-day trial available for remote-access add-on) |
+| **IDEXX Neo** | **~$4.4B Revenue / ~$40B+ Market Cap** *(IDEXX Laboratories - NASDAQ: IDXX)* | Modern cloud-based veterinary practice-management platform from IDEXX supporting medical records, scheduling, communications, billing, inventory and fast practice workflows. | Starts at $235/month (single-DVM base plan, scales up to $290/month per user tier) | 15-day free trial with full cloud PIMS access and sample workflow data (no credit card required); no free-forever plan |
+| **IDEXX Animana** | **~$4.4B Revenue / ~$40B+ Market Cap** *(IDEXX Laboratories - NASDAQ: IDXX)* | Cloud-based veterinary practice-management system with clinical records, workflow management, scheduling, invoicing, reporting and direct integration with diagnostic instruments. | Starts at ~€120 – €150/month (~$130 – $160/month base practice tier) | No free-forever plan; Free guided product tour and trial demo account upon request (0-day self-serve trial) |
+| **ezyVet** | **~$150M+ Valuation** *(IDEXX Subsidiary / $40B+ Parent)* | Cloud-based veterinary practice management platform providing deep clinical records, automated scheduling, billing, inventory, powerful reporting and global integrations. | Starts at ~$245 – $260.50/month (base tier / per active user) | No free-forever plan; Free guided demo only (0-day self-serve trial, live sandbox walkthrough upon consultation) |
+| **Vetspire** | **~$2.0B+ Parent Valuation** *(Thrive Pet Healthcare / 500+ Hospitals)* | Cloud veterinary practice-management platform offering AI-assisted medical records, scheduling, billing, inventory, client communication, reporting and multi-location hospital management. | Starts at ~$349/month per full-time DVM (clinical core tier) | No free-forever plan; Free guided demo and consultative pilot environment (0-day self-serve trial for core PIMS) |
+| **Provet Cloud** | **~$250M Market Cap / €40M+ ARR** *(Nordhealth - OSL: NORDH)* | Leading European & global cloud veterinary practice-management platform covering clinical records, scheduling, billing, inventory, client communication, reporting and integrations. | Starts at $99/month (1 veterinarian tier with unlimited support staff; Pro plan starts at $299/month) | No free-forever plan; Free live demo and custom pilot access upon request (0-day self-serve trial) |
+| **DaySmart Vet** | **~$100M+ Revenue / ~$500M+ Valuation** *(DaySmart / LLR Partners)* | Cloud veterinary practice-management software supporting flexible scheduling, patient management, automatic reminders, integrated payments, reporting and clinic administration. | Starts at $116/month (Essential tier for solo practitioners) | 14-day free trial with full feature access including scheduling, patient charts, and communications; no free-forever plan |
+| **Shepherd** | **~$25M+ Funding / ~$80M+ Valuation** *(Shepherd Veterinary Software)* | Cloud veterinary practice-management platform designed by veterinarians for modern companion-animal practices with SOAP charting, auto-invoicing, scheduling, and client messaging. | Starts at $299/month (1 doctor base tier; +$99/month per additional doctor) | Free interactive sandbox trial environment and live demo upon request (0-day public self-serve trial); no free-forever plan |
+| **Digitail** | **~$15M+ Funding / ~$60M+ Valuation** *(Digitail HQ)* | All-in-one cloud-native veterinary practice-management platform with electronic medical records, digital client portal, treatment plans, invoicing, stock inventory, and native AI assistants. | Starts at $289/user/month (Mobile / Single Vet plan) | No free-forever plan; Free 1-on-1 guided live demo and sandbox walkthrough (0-day self-serve trial) |
+| **Digitail AI** | **~$15M+ Funding / ~$60M+ Valuation** *(Digitail HQ)* | AI-native veterinary workflow capabilities integrated into Digitail's PIMS ecosystem, providing automated clinical SOAP notes transcription, diagnostic summaries, and client discharge instructions. | Starts at $289/month (bundled with Digitail Core / AI tier) | No free-forever plan; Free interactive AI demonstration and trial pilot within Digitail demo environment (0-day self-serve trial) |
+| **PetDesk** | **~$30M+ Funding / ~$50M+ Valuation** *(PetDesk LLC)* | Veterinary client-engagement and communication platform focused on mobile app appointment booking, automated two-way SMS, health reminders, loyalty programs, and VoIP phone systems. | Starts at $249/month (Core client engagement package, month-to-month) | No free-forever plan; Free consultation demo with live portal preview (0-day self-serve trial) |
+| **Hippo Manager** | **~$10M–$20M Valuation** *(Acquired by Shepherd)* | Cloud veterinary practice-management software providing simplified patient charts, scheduling, point-of-sale billing, inventory control, automated reminders, and financial reports. | Starts at ~$299/month (historical baseline for up to 6 users; now integrated into Shepherd) | No free-forever plan; Free demo and migration trial to Shepherd platform (0-day standalone self-serve trial) |
+| **Vetport** | **~$5M – $10M Revenue** *(VETport LLC)* | Pioneer cloud-based veterinary practice-management software providing electronic health records (EMR), scheduling, billing, stock control, multi-branch support, and patient portals. | Starts at $199 – $229/month (Solo/Standard clinic tier) | 14-day free trial with core EMR, scheduling, and billing features; no free-forever plan |
+| **VetBlue** | **~$1M – $5M Revenue** *(VetBlue LLC)* | Boutique cloud veterinary practice-management platform optimized for equine, mobile, holistic, and mixed-animal veterinarians with patient charting, scheduling, invoicing, and communications. | Starts at ~$97/month (base single-user practice tier) | 30-day free trial upon signup/consultation with full cloud practice access; no free-forever plan |
+
+---
+
+## 💻 Open-Source GitHub Projects
+
+Open-source veterinary software gives practices complete data sovereignty, customizability, freedom from vendor lock-in, and full control over clinical data schemas.
+
+Below are open-source veterinary and animal-health repositories, sorted in descending order by **GitHub Star Count**:
+
+### 🚀 Complete Practice Management & Clinical Systems
+
+- **[Yosemite Crew](https://github.com/YosemiteCrew/Yosemite-Crew)** [![GitHub stars](https://img.shields.io/github/stars/YosemiteCrew/Yosemite-Crew?style=social&color=white)](https://github.com/YosemiteCrew/Yosemite-Crew/stargazers)
+  - 🐾 Modern open-source animal-health operating system and veterinary practice information management system (PIMS). Built with web, mobile, and developer-platform components, featuring FHIR R4 interoperability, customizable workflows, and open REST APIs.
+- **[ddd-vet-sample](https://github.com/ardalis/ddd-vet-sample)** [![GitHub stars](https://img.shields.io/github/stars/ardalis/ddd-vet-sample?style=social&color=white)](https://github.com/ardalis/ddd-vet-sample/stargazers)
+  - 🏥 A Domain-Driven Design (DDD) reference implementation of a veterinary hospital management system demonstrating clean architecture, appointment scheduling, patient medical history, and clinical billing models.
+- **[ARKA Veterinary Clinic](https://github.com/pjborowiecki/ARKA-Veterinary-Clinic-Page-and-Appointment-Booking-System)** [![GitHub stars](https://img.shields.io/github/stars/pjborowiecki/ARKA-Veterinary-Clinic-Page-and-Appointment-Booking-System?style=social&color=white)](https://github.com/pjborowiecki/ARKA-Veterinary-Clinic-Page-and-Appointment-Booking-System/stargazers)
+  - 📅 Full-stack veterinary clinic management and booking platform built with Next.js 14 (App Router, Server Actions), TypeScript, Next-Auth, PostgreSQL (Neon), Drizzle ORM, and Tailwind CSS.
+- **[Animal Shelter Manager (ASM3)](https://github.com/sheltermanager/asm3)** [![GitHub stars](https://img.shields.io/github/stars/sheltermanager/asm3?style=social&color=white)](https://github.com/sheltermanager/asm3/stargazers)
+  - 🐕 Complete open-source management software for animal shelters, rescue organizations, and veterinary clinics. Tracks medical histories, vaccination schedules, animal intake, microchips, and adoption records.
+- **[PawHaven](https://github.com/aoda-zhang/PawHaven-FullStack-React-NodeJS)** [![GitHub stars](https://img.shields.io/github/stars/aoda-zhang/PawHaven-FullStack-React-NodeJS?style=social&color=white)](https://github.com/aoda-zhang/PawHaven-FullStack-React-NodeJS/stargazers)
+  - 🐈 Full-stack animal rescue and veterinary case management platform built with React and Node.js to log, track, and manage animal rehabilitation cases.
+- **[PetStoreAndClinic](https://github.com/kocaqi/PetStoreAndClinic)** [![GitHub stars](https://img.shields.io/github/stars/kocaqi/PetStoreAndClinic?style=social&color=white)](https://github.com/kocaqi/PetStoreAndClinic/stargazers)
+  - 🛍️ Full-stack veterinary clinic and pet pharmacy management software developed using Spring Boot and React.
+- **[PetCare](https://github.com/geosem42/PetCare)** [![GitHub stars](https://img.shields.io/github/stars/geosem42/PetCare?style=social&color=white)](https://github.com/geosem42/PetCare/stargazers)
+  - 🩺 Patient Management System (PMS) tailored for veterinary clinics, constructed with Laravel, Inertia.js, and Vue.js.
+- **[OpenVPM](https://github.com/evangauer/openvpm)** [![GitHub stars](https://img.shields.io/github/stars/evangauer/openvpm?style=social&color=white)](https://github.com/evangauer/openvpm/stargazers)
+  - ⚡ Modern AGPLv3 cloud-native, API-first self-hostable veterinary PIMS. Implements patient/client management, appointment scheduling, SOAP medical records, vaccination tracking, prescriptions, invoicing, and REST APIs.
+- **[vet-clinic](https://github.com/ab-noori/vet-clinic)** [![GitHub stars](https://img.shields.io/github/stars/ab-noori/vet-clinic?style=social&color=white)](https://github.com/ab-noori/vet-clinic/stargazers)
+  - 🗄️ Relational database structure and management interface for veterinary clinics, managing animals, pet owners, clinic staff, and consultation visits.
+- **[Vet-Management-System](https://github.com/blingyplus/Vet-Management-System)** [![GitHub stars](https://img.shields.io/github/stars/blingyplus/Vet-Management-System?style=social&color=white)](https://github.com/blingyplus/Vet-Management-System/stargazers)
+  - 📋 Comprehensive open-source software suite for veterinary practices, featuring appointment booking, medical histories, vaccination tracking, and inventory control.
+- **[OpenVPMS](https://github.com/CharltonIT/openvpms)** [![GitHub stars](https://img.shields.io/github/stars/CharltonIT/openvpms?style=social&color=white)](https://github.com/CharltonIT/openvpms/stargazers)
+  - 🏛️ Long-standing open-source veterinary practice management system covering clinical records, business rules, automated reminders, SMS integration, ETL migration, and reporting tools.
+- **[VetEssence](https://github.com/hlmitecnologia/vetessence)** [![GitHub stars](https://img.shields.io/github/stars/hlmitecnologia/vetessence?style=social&color=white)](https://github.com/hlmitecnologia/vetessence/stargazers)
+  - 🌐 Self-hosted veterinary ERP and PIMS built on Laravel. Integrates clinical SOAP records, pharmacy management, financial invoicing, teleconsultation, and multi-branch support.
+
+---
+
+### 🩺 Specialized Veterinary Tools, AI & Clinical NLP
 
-Edit
-Top Veterinary Practice Management Ecosystem
+- **[VetDataHub](https://github.com/Vetdatahub/VetDataHub_Website)** [![GitHub stars](https://img.shields.io/github/stars/Vetdatahub/VetDataHub_Website?style=social&color=white)](https://github.com/Vetdatahub/VetDataHub_Website/stargazers)
+  - 📊 Open-source veterinary data repository dedicated to advancing veterinary clinical research, informatics, diagnostic models, and dataset sharing.
+- **[VetTag](https://github.com/yuhui-zh15/VetTag)** [![GitHub stars](https://img.shields.io/github/stars/yuhui-zh15/VetTag?style=social&color=white)](https://github.com/yuhui-zh15/VetTag/stargazers)
+  - 🤖 Official code release for VetTag: improving automated veterinary clinical diagnosis coding and SOAP record classification via large language models.
+- **[VetClaw](https://github.com/OpenVet-Projects/VetClaw)** [![GitHub stars](https://img.shields.io/github/stars/OpenVet-Projects/VetClaw?style=social&color=white)](https://github.com/OpenVet-Projects/VetClaw/stargazers)
+  - 🦾 The open-source veterinary AI skill library containing 50+ species-aware clinical tools, openFDA pharmaceutical reference clients, and diagnostic workflows.
 
-Curated List of SaaS Products & Open-Source GitHub Projects
-Focused on Veterinary Practice Management, PIMS, EMR, Scheduling, Billing, Inventory, Client Engagement & Veterinary Workflow Automation
-Last updated: August 2026
+---
 
-This repository tracks notable SaaS/hosted platforms and open-source projects for Veterinary Practice Management Systems (PIMS), Veterinary EMR, appointment scheduling, medical records, pharmacy and inventory, billing, client communication, laboratory integration, telemedicine, and veterinary practice operations.
+### 🏗️ Foundational Open-Source Healthcare & ERP Building Blocks
 
-Examples include ezyVet, IDEXX Cornerstone, Covetrus AVImark, IDEXX Neo, Digitail, NaVetor, Provet Cloud, IDEXX Animana, DaySmart Vet, and PetDesk.
+The following battle-tested open-source platforms serve as robust building blocks for creating custom, enterprise-grade veterinary ecosystems:
 
-Open-source emphasis: This repository deliberately gives substantial attention to open-source veterinary practice-management software that can be self-hosted, customized, integrated with other systems, or used as a foundation for veterinary technology development.
+| Project | GitHub Stars | Description & Veterinary Use Case |
+| :--- | :--- | :--- |
+| **[Grafana](https://github.com/grafana/grafana)** | [![GitHub stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers) | Operational dashboards, real-time veterinary clinic throughput monitoring, and financial telemetry. |
+| **[Odoo](https://github.com/odoo/odoo)** | [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) | Extensible open-source ERP framework with POS billing, inventory management, and appointment scheduling modules. |
+| **[MinIO](https://github.com/minio/minio)** | [![GitHub stars](https://img.shields.io/github/stars/minio/minio?style=social&color=white)](https://github.com/minio/minio/stargazers) | S3-compatible high-performance object storage for veterinary X-rays, ultrasound videos, DICOM files, and PDF lab results. |
+| **[Metabase](https://github.com/metabase/metabase)** | [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers) | Business intelligence and clinical analytics query engine for structured veterinary relational databases. |
+| **[ERPNext](https://github.com/frappe/erpnext)** | [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) | Open-source ERP platform handling clinic accounting, multi-location inventory, purchase orders, and asset tracking. |
+| **[Keycloak](https://github.com/keycloak/keycloak)** | [![GitHub stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers) | Enterprise identity provider, OpenID Connect/OAuth2 authentication, and role-based access control (RBAC) for clinical staff. |
+| **[OpenEMR](https://github.com/openemr/openemr)** | [![GitHub stars](https://img.shields.io/github/stars/openemr/openemr?style=social&color=white)](https://github.com/openemr/openemr/stargazers) | Comprehensive healthcare EMR platform whose modular clinical architecture provides patterns for complex animal-health systems. |
 
-The open-source ecosystem is much smaller than the commercial veterinary PIMS market. However, projects such as OpenVPM, OpenVPMS, Yosemite Crew, GNUVet, Ababu and VetEssence provide increasingly interesting foundations for clinics and developers seeking alternatives to proprietary veterinary practice-management systems. OpenVPM, for example, is an AGPLv3, API-first, self-hostable veterinary PIMS with patient/client management, scheduling, SOAP records, billing, inventory, communications and a REST API.
+---
 
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites or GitHub repositories.
+## 🏛️ Recommended Open-Source Veterinary Architecture Stack
 
-Table of Contents
+For veterinary clinics, universities, and health-tech developers seeking to deploy a production-grade, self-hosted alternative to proprietary SaaS platforms (such as ezyVet, Cornerstone, or Digitail), the following decoupled architecture is recommended:
 
-SaaS/Hosted Platforms
+```mermaid
+flowchart TD
+    subgraph Client["🐾 Client & Patient Touchpoints"]
+        CP[📱 Client Portal & Online Booking]
+        SMS[💬 SMS & WhatsApp Reminders]
+        KIOSK[🖥️ Clinic Check-In Kiosk]
+    end
 
-Open-Source GitHub Projects
+    subgraph CorePIMS["🏥 Core Veterinary PIMS & EMR Layer"]
+        PIMS[OpenVPM / Yosemite Crew / OpenVPMS]
+        SOAP[📝 SOAP Notes & Clinical Records]
+        SCHED[📅 Appointment & Surgery Queue]
+        RX[💊 Pharmacy & Inventory Tracking]
+        BILL[💳 Billing & Invoicing Engine]
+    end
 
-Additional Strong Open-Source Options
+    subgraph Interop["⚡ Interoperability & Integration Layer"]
+        API[🚀 Scoped REST API & Webhooks]
+        FHIR[🔗 FHIR R4 & HL7 Adapters]
+        DICOM[🩻 PACS / DICOM Imaging Connector]
+        LAB[🔬 Diagnostic Lab Gateway IDEXX / Antech]
+    end
 
-Recommended Open-Source Veterinary PIMS Stack
+    subgraph AI["🤖 AI & Automation Services"]
+        LLM[🎙️ AI Ambient Scribe & Speech-to-SOAP]
+        AUTO[📋 Automated Discharge Summaries]
+    end
 
-How to Contribute
+    subgraph Infra["🔒 Infrastructure & Storage"]
+        DB[(🐘 PostgreSQL Database)]
+        OBJ[(🗄️ MinIO S3 Object Storage)]
+        AUTH[🔑 Keycloak Identity & RBAC]
+        BI[📊 Grafana / Metabase Analytics]
+    end
 
-Disclaimer
+    Client --> Interop
+    Interop --> CorePIMS
+    CorePIMS --> SOAP & SCHED & RX & BILL
+    CorePIMS --> AI
+    CorePIMS --> DB
+    CorePIMS --> OBJ
+    CorePIMS --> AUTH
+    DB --> BI
+```
 
-SaaS/Hosted Platforms
+### 🔑 Core Principles for Modern Veterinary Systems:
+1. **Data Ownership:** Veterinary practices must own their complete clinical, patient, and financial databases with open export mechanisms.
+2. **Standardized Interoperability:** Veterinary records should conform to structured healthcare schemas (e.g., FHIR R4 resources: `Patient`, `Encounter`, `Condition`, `MedicationRequest`, `Observation`).
+3. **AI-Ready Pipelines:** Clean REST APIs and webhook feeds enable local LLMs and ambient AI scribes to automate documentation without clinical safety compromises.
 
-| Product | Description | Pricing (Starting Tier) | Free Tier / Free Trial Limits |
-| :--- | :--- | :--- | :--- |
-| **ezyVet** | Cloud-based veterinary practice management platform providing patient records, scheduling, clinical workflows, billing, inventory, reporting and integrations for veterinary practices. | Starts at ~$245 – $260.50/month (base tier / per active user) | No free-forever plan; Free guided demo only (0-day self-serve trial, live sandbox walkthrough upon consultation) |
-| **IDEXX Cornerstone** | Established veterinary practice-management platform combining electronic medical records, scheduling, billing, inventory, reporting and integration with IDEXX diagnostic and laboratory services. | Starts at ~$420/month (base package per DVM / on-premise license + support) | No free-forever plan; Free guided demo only (0-day self-serve trial for core PIMS; 15-day trial available for remote-access add-on) |
-| **Covetrus AVImark** | Veterinary practice-management system supporting patient records, scheduling, treatment plans, billing, inventory, reminders and general practice workflows. | Starts at ~$169/month (or ~$3,000–$5,000 upfront software license + monthly support) | No free-forever plan; Free guided demo only (0-day self-serve trial, custom practice consultation provided) |
-| **IDEXX Neo** | Cloud-based veterinary practice-management platform from IDEXX supporting medical records, scheduling, communications, billing, inventory and practice workflows. | Starts at $235/month (single-DVM base plan, scales up to $290/month per user tier) | 15-day free trial with full cloud PIMS access and sample workflow data (no credit card required); no free-forever plan |
-| **Digitail** | Cloud-native veterinary practice-management platform with medical records, appointment management, client communication, treatment plans, invoicing, inventory and integrations. | Starts at $289/user/month (Mobile / Single Vet plan) | No free-forever plan; Free 1-on-1 guided live demo and sandbox walkthrough (0-day self-serve trial) |
-| **NaVetor** | Cloud veterinary practice-management platform designed around veterinary workflows including scheduling, patient records, SOAP notes, billing, inventory, reminders and reporting. | Starts at $129 – $200/month (1–3 users base tier; $0/month when bundled with qualifying Patterson payment processing) | 15-day free trial with full feature access and cloud onboarding (no credit card required); no free-forever plan |
-| **Provet Cloud** | Cloud veterinary practice-management platform covering clinical records, scheduling, billing, inventory, client communication, reporting and integrations for veterinary practices. | Starts at $99/month (1 veterinarian tier with unlimited support staff; Pro plan starts at $299/month) | No free-forever plan; Free live demo and custom pilot access upon request (0-day self-serve trial) |
-| **IDEXX Animana** | Cloud-based veterinary practice-management system with clinical records, workflow management, scheduling, invoicing, reporting and integration with diagnostic services. | Starts at ~€120 – €150/month (~$130 – $160/month base practice tier) | No free-forever plan; Free guided product tour and trial demo account upon request (0-day self-serve trial) |
-| **DaySmart Vet** | Cloud veterinary practice-management software supporting scheduling, patient management, reminders, payments, reporting and practice administration. | Starts at $116/month (Essential tier for solo practitioners) | 14-day free trial with full feature access including scheduling, patient charts, and communications; no free-forever plan |
-| **PetDesk** | Veterinary client-engagement platform focused on appointment booking, reminders, communications, wellness and pet-owner engagement. It is more client-engagement oriented than a complete PIMS. | Starts at $249/month (Core client engagement package, month-to-month) | No free-forever plan; Free consultation demo with live portal preview (0-day self-serve trial) |
-| **Shepherd** | Cloud veterinary practice-management platform designed for modern companion-animal practices with medical records, scheduling, communications, billing and workflow management. | Starts at $299/month (1 doctor base tier; +$99/month per additional doctor) | Free interactive sandbox trial environment and live demo upon request (0-day public self-serve trial); no free-forever plan |
-| **Vetspire** | Cloud veterinary practice-management platform offering medical records, scheduling, billing, inventory, client communication, reporting and multi-location management. | Starts at ~$349/month per full-time DVM (clinical core tier) | No free-forever plan; Free guided demo and consultative pilot environment (0-day self-serve trial for core PIMS) |
-| **Covetrus Pulse** | Cloud-oriented veterinary practice-management ecosystem from Covetrus integrating clinical, administrative and practice-management workflows. | Starts at ~$250 – $350/month (base cloud vOS subscription tier per practice) | No free-forever plan; Free guided workflow demo and tailored migration assessment (0-day self-serve trial) |
-| **Hippo Manager** | Veterinary practice-management software providing scheduling, patient records, billing, inventory, reminders and reporting. | Starts at ~$299/month (historical baseline for up to 6 users; now integrated into Shepherd) | No free-forever plan; Free demo and migration trial to Shepherd platform (0-day standalone self-serve trial) |
-| **ImproMed** | Veterinary practice-management technology associated with Covetrus, supporting clinical and operational workflows for veterinary practices. | Starts at ~$5,000 one-time base license + ~$150–$300/month support & maintenance package | No free-forever plan; Free guided sales demonstration and architectural walkthrough (0-day self-serve trial) |
-| **VetBlue** | Cloud veterinary practice-management platform focused on practice workflows, patient records, scheduling and administrative functions. | Starts at ~$97/month (base single-user practice tier) | 30-day free trial upon signup/consultation with full cloud practice access; no free-forever plan |
-| **Vetport** | Veterinary practice-management software providing clinical records, scheduling, billing, inventory, client management and reporting. | Starts at $199 – $229/month (Solo/Standard clinic tier) | 14-day free trial with core EMR, scheduling, and billing features; no free-forever plan |
-| **Digitail AI** | AI-oriented veterinary workflow capabilities integrated into Digitail's broader PIMS ecosystem, aimed at reducing administrative work and improving clinical documentation. | Starts at $289/month (bundled with Digitail Core / AI add-on tier) | No free-forever plan; Free interactive AI demonstration and trial pilot within Digitail demo environment (0-day self-serve trial) |
+---
 
-Open-Source GitHub Projects
+## 📈 Star History
 
-Note: The projects below are not all equally mature or complete. They range from modern full PIMS platforms to older veterinary-management systems and smaller clinical applications. They are deliberately separated from commercial SaaS products.
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Veterinary-Practice-Management&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Veterinary-Practice-Management&type=date&legend=top-left)
 
-Full Veterinary Practice Management Systems
+---
 
-OpenVPM
-Modern open-source PIMS — strongest current option.
-AGPLv3 veterinary practice-management system designed to be cloud-native, API-first and self-hostable. It includes patient/client management, appointment scheduling, SOAP medical records, vaccination records, prescriptions, billing, inventory, communications, reporting, client portal functionality and a REST API.
+## 🤝 How to Contribute
 
-OpenVPMS
-Established open-source Veterinary PIMS.
-OpenVPMS is a long-running open-source veterinary practice-management project covering veterinary clinical and business workflows. The project originated around an open-source veterinary practice-management ecosystem and includes framework, business rules, reporting, SMS, ETL and web components.
+Contributions are warmly welcomed! Help build the world's most useful open veterinary technology index:
 
-Yosemite Crew
-Open-source animal-health operating system / PIMS.
-Modern open-source platform for animal health combining a veterinary practice information-management system with web, mobile and developer-platform components. It emphasizes customizable workflows, open APIs, FHIR R4 interoperability and extensibility.
+1. 🍴 **Fork the repository**.
+2. 🌿 **Create a feature branch**: `git checkout -b add-veterinary-tool`.
+3. 📝 **Add your entry**: Ensure you follow the tabular format for SaaS products or include the social star badge `[![GitHub stars](https://img.shields.io/github/stars/owner/repo?style=social&color=white)](https://github.com/owner/repo/stargazers)` for open-source repositories.
+4. 💡 **Include factual information**: Accurate pricing, free trial limits, license details, and technical focus.
+5. 🚀 **Submit a Pull Request** with a descriptive summary of your additions.
 
-GNUVet
-Open-source veterinary practice-management software.
-Free veterinary practice-management system designed for multi-user environments. Features include patient history, therapies, appointments, vaccination reminders, invoicing, sales and statistics. The project describes itself as pre-alpha/incomplete, so it is best treated as an experimental or legacy project rather than a production-ready replacement.
+---
 
-Ababu
-Open-source veterinary clinical/PIMS software.
-Problem-oriented veterinary practice-management system written in PHP and using MariaDB. It was designed for local networks or cloud deployment and includes clinical records and practice-management capabilities. The project is AGPL-licensed.
+## ⚖️ Disclaimer
 
-VetEssence
-Open-source veterinary ERP/PIMS.
-Self-hosted veterinary-management platform built with Laravel. It combines clinical records, SOAP workflows, pharmacy, financial management, invoices, scheduling, teleconsultation, multi-branch functionality and regulatory-oriented features.
+*This repository is a community-curated directory intended for informational, educational, and research purposes. Commercial product names, logos, and trademarks are the property of their respective owners. Mention of proprietary software or open-source projects does not constitute an endorsement. Pricing figures and trial durations reflect public market estimates and may vary by region, practice size, and vendor terms. Always verify software licenses, clinical accuracy, and data security compliance before deploying clinical software in a production veterinary setting.*
 
-Veterinary Data & Interoperability
+---
 
-Yosemite Crew FHIR Platform
-Veterinary interoperability foundation.
-Yosemite Crew explicitly positions FHIR R4 as part of its open integration architecture, making it particularly interesting for developers looking to connect veterinary PIMS data with modern healthcare-style APIs.
-
-OpenVPM API
-API-first veterinary PIMS foundation.
-OpenVPM provides structured veterinary data models, REST API endpoints and webhooks intended for third-party integrations, automation, AI agents and external veterinary applications.
-
-OpenVPMS ETL
-Veterinary data migration/integration.
-OpenVPMS includes ETL-related components that can be useful when constructing data-import and migration workflows for veterinary systems.
-
-Open-Source Veterinary Workflow Building Blocks
-
-OpenMRS
-Healthcare EMR framework — not veterinary-specific.
-Open-source medical-record platform whose modular architecture can provide ideas or reusable architectural patterns for building animal-health information systems.
-
-GNU Health
-Open-source health information system — not veterinary-specific.
-A broad open-source health-information ecosystem that can provide infrastructure and architectural inspiration for animal-health projects, although it should not be treated as a veterinary PIMS out of the box.
-
-ERPNext
-ERP/inventory/finance foundation.
-Open-source ERP with accounting, inventory, purchasing, CRM and business-management functions. It can serve as an administrative layer around a veterinary PIMS.
-
-Odoo Community
-ERP/workflow foundation.
-Open-source ERP platform with CRM, accounting, inventory, appointments and other business modules. Veterinary-specific functionality would need to be added or integrated.
-
-Additional Strong Open-Source Options
-
-The following projects are not necessarily complete veterinary PIMS replacements but can provide useful components when constructing an open veterinary software ecosystem:
-
-OpenVPM for modern self-hosted veterinary PIMS functionality.
-
-OpenVPMS for established veterinary practice-management architecture.
-
-Yosemite Crew for modern animal-health PIMS, mobile applications and open APIs.
-
-GNUVet for an open-source veterinary-management reference implementation.
-
-Ababu for problem-oriented veterinary clinical management.
-
-VetEssence for a modern self-hosted veterinary ERP/PIMS approach.
-
-ERPNext for accounting, purchasing, inventory and business-management functions.
-
-Odoo Community for customizable ERP and workflow infrastructure.
-
-FHIR implementations for interoperable health-data architectures.
-
-PostgreSQL as a robust relational database foundation for structured veterinary records.
-
-MinIO for self-hosted object storage of documents, images and other clinical files.
-
-Keycloak for identity management, authentication and role-based access control.
-
-Grafana for practice dashboards and operational analytics.
-
-Metabase for open-source veterinary practice reporting and business intelligence.
-
-Recommended Open-Source Veterinary PIMS Stack
-
-For organizations wanting to build an open-source alternative to ezyVet, Cornerstone, AVImark, IDEXX Neo, Digitail, NaVetor or Provet Cloud, a practical architecture could combine:
-
-Veterinary Practice Management / PIMS
-
-OpenVPM / OpenVPMS / Yosemite Crew / VetEssence
-
-↓
-
-Clinical Record
-
-Patient + Owner + SOAP + Diagnosis + Treatment + Prescription + Vaccination + Laboratory
-
-↓
-
-Scheduling & Workflow
-
-Appointments + Calendar + Treatment Queue + Hospitalization + Surgery + Follow-up
-
-↓
-
-Billing & Inventory
-
-Invoices + Payments + Pharmacy + Stock + Purchase Orders + Reorder Management
-
-↓
-
-Integration / API Layer
-
-REST API + Webhooks + FHIR + HL7-style adapters
-
-↓
-
-Laboratory & Diagnostic Integration
-
-IDEXX / Antech / reference laboratories / imaging systems / external diagnostic APIs
-
-↓
-
-Client Engagement
-
-Email + SMS + WhatsApp adapters + Client Portal + Online Booking
-
-↓
-
-Analytics
-
-PostgreSQL + Grafana / Metabase
-
-↓
-
-AI / Automation
-
-Local LLMs + Cloud LLMs + AI Scribe + Appointment Agent + Clinical Documentation
-
-↓
-
-Infrastructure
-
-Docker + PostgreSQL + S3/MinIO + Keycloak + Redis
-
-A particularly promising open-source combination is:
-
-OpenVPM + OpenVPMS/Yosemite Crew + PostgreSQL + FHIR + MinIO + Keycloak + Grafana/Metabase
-
-The important architectural principle should be:
-
-The veterinary practice should own its clinical and business data and be able to export it in a documented, structured format.
-
-A modern open veterinary PIMS should therefore expose:
-
-Patients → Owners → Encounters → SOAP Notes → Diagnoses → Treatments → Prescriptions → Vaccinations → Labs → Imaging → Appointments → Invoices → Inventory
-
-through documented APIs rather than keeping critical information locked inside proprietary databases.
-
-OpenVPM is particularly aligned with this architecture because its current project describes structured relational clinical data, scoped REST APIs and signed webhooks for supported integrations.
-
-How to Contribute
-
-Fork the repo.
-
-Add/edit entries in README.md (follow existing format).
-
-Include: name, GitHub/official link, 1–2 sentence description, and whether it is PIMS, EMR, clinical software, ERP, interoperability layer or infrastructure.
-
-Clearly distinguish between a complete veterinary practice-management system and a component that can be used to build one.
-
-Prefer actively maintained projects with clear licenses and documentation.
-
-Mention the license where it materially affects self-hosting or commercial use.
-
-Submit PR with a short explanation.
-
-Star the repo if you find it useful!
-
-Disclaimer
-
-This is a community-curated list — not exhaustive and not an endorsement.
-
-Commercial veterinary PIMS products frequently combine several functions including EMR, scheduling, billing, inventory, pharmacy, laboratory integration, client communication and analytics.
-
-Open-source veterinary practice-management software is considerably smaller in number and maturity than the commercial PIMS market.
-
-Some projects listed here are experimental, early-stage or legacy projects and should not be assumed to be production-ready.
-
-OpenVPM, OpenVPMS, Yosemite Crew, VetEssence, GNUVet and Ababu have substantially different levels of maturity and feature coverage.
-
-Healthcare-style interoperability technologies such as FHIR are useful architectural references, but veterinary data models and regulatory requirements may differ from human healthcare.
-
-Veterinary clinical software should implement appropriate authentication, authorization, audit logging, encryption, backups, disaster recovery and privacy controls.
-
-Always verify project activity, license terms, integrations, regulatory requirements and production readiness before deploying an open-source veterinary PIMS.
-
-Made for veterinarians, veterinary hospitals, practice managers, veterinary technicians, animal-health researchers, developers, and organizations building open veterinary technology.
-Let's make veterinary practice management more open, interoperable, customizable, data-owning, AI-ready, and community-driven.
+<p align="center">
+  Made with 🐾 for veterinarians, hospital managers, veterinary technicians, animal-health researchers, and clinical software developers worldwide.
+</p>
