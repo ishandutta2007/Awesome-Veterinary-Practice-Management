@@ -33,59 +33,26 @@ Disclaimer
 
 SaaS/Hosted Platforms
 
-ezyVet
-Cloud-based veterinary practice management platform providing patient records, scheduling, clinical workflows, billing, inventory, reporting and integrations for veterinary practices.
-
-IDEXX Cornerstone
-Established veterinary practice-management platform combining electronic medical records, scheduling, billing, inventory, reporting and integration with IDEXX diagnostic and laboratory services.
-
-Covetrus AVImark
-Veterinary practice-management system supporting patient records, scheduling, treatment plans, billing, inventory, reminders and general practice workflows.
-
-IDEXX Neo
-Cloud-based veterinary practice-management platform from IDEXX supporting medical records, scheduling, communications, billing, inventory and practice workflows.
-
-Digitail
-Cloud-native veterinary practice-management platform with medical records, appointment management, client communication, treatment plans, invoicing, inventory and integrations.
-
-NaVetor
-Cloud veterinary practice-management platform designed around veterinary workflows including scheduling, patient records, SOAP notes, billing, inventory, reminders and reporting.
-
-Provet Cloud
-Cloud veterinary practice-management platform covering clinical records, scheduling, billing, inventory, client communication, reporting and integrations for veterinary practices.
-
-IDEXX Animana
-Cloud-based veterinary practice-management system with clinical records, workflow management, scheduling, invoicing, reporting and integration with diagnostic services.
-
-DaySmart Vet
-Cloud veterinary practice-management software supporting scheduling, patient management, reminders, payments, reporting and practice administration.
-
-PetDesk
-Veterinary client-engagement platform focused on appointment booking, reminders, communications, wellness and pet-owner engagement. It is more client-engagement oriented than a complete PIMS.
-
-Shepherd
-Cloud veterinary practice-management platform designed for modern companion-animal practices with medical records, scheduling, communications, billing and workflow management.
-
-Vetspire
-Cloud veterinary practice-management platform offering medical records, scheduling, billing, inventory, client communication, reporting and multi-location management.
-
-Covetrus Pulse
-Cloud-oriented veterinary practice-management ecosystem from Covetrus integrating clinical, administrative and practice-management workflows.
-
-Hippo Manager
-Veterinary practice-management software providing scheduling, patient records, billing, inventory, reminders and reporting.
-
-ImproMed
-Veterinary practice-management technology associated with Covetrus, supporting clinical and operational workflows for veterinary practices.
-
-VetBlue
-Cloud veterinary practice-management platform focused on practice workflows, patient records, scheduling and administrative functions.
-
-Vetport
-Veterinary practice-management software providing clinical records, scheduling, billing, inventory, client management and reporting.
-
-Digitail AI
-AI-oriented veterinary workflow capabilities integrated into Digitail's broader PIMS ecosystem, aimed at reducing administrative work and improving clinical documentation.
+| Product | Description | Pricing (Starting Tier) | Free Tier / Free Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **ezyVet** | Cloud-based veterinary practice management platform providing patient records, scheduling, clinical workflows, billing, inventory, reporting and integrations for veterinary practices. | Starts at ~$245 – $260.50/month (base tier / per active user) | No free-forever plan; Free guided demo only (0-day self-serve trial, live sandbox walkthrough upon consultation) |
+| **IDEXX Cornerstone** | Established veterinary practice-management platform combining electronic medical records, scheduling, billing, inventory, reporting and integration with IDEXX diagnostic and laboratory services. | Starts at ~$420/month (base package per DVM / on-premise license + support) | No free-forever plan; Free guided demo only (0-day self-serve trial for core PIMS; 15-day trial available for remote-access add-on) |
+| **Covetrus AVImark** | Veterinary practice-management system supporting patient records, scheduling, treatment plans, billing, inventory, reminders and general practice workflows. | Starts at ~$169/month (or ~$3,000–$5,000 upfront software license + monthly support) | No free-forever plan; Free guided demo only (0-day self-serve trial, custom practice consultation provided) |
+| **IDEXX Neo** | Cloud-based veterinary practice-management platform from IDEXX supporting medical records, scheduling, communications, billing, inventory and practice workflows. | Starts at $235/month (single-DVM base plan, scales up to $290/month per user tier) | 15-day free trial with full cloud PIMS access and sample workflow data (no credit card required); no free-forever plan |
+| **Digitail** | Cloud-native veterinary practice-management platform with medical records, appointment management, client communication, treatment plans, invoicing, inventory and integrations. | Starts at $289/user/month (Mobile / Single Vet plan) | No free-forever plan; Free 1-on-1 guided live demo and sandbox walkthrough (0-day self-serve trial) |
+| **NaVetor** | Cloud veterinary practice-management platform designed around veterinary workflows including scheduling, patient records, SOAP notes, billing, inventory, reminders and reporting. | Starts at $129 – $200/month (1–3 users base tier; $0/month when bundled with qualifying Patterson payment processing) | 15-day free trial with full feature access and cloud onboarding (no credit card required); no free-forever plan |
+| **Provet Cloud** | Cloud veterinary practice-management platform covering clinical records, scheduling, billing, inventory, client communication, reporting and integrations for veterinary practices. | Starts at $99/month (1 veterinarian tier with unlimited support staff; Pro plan starts at $299/month) | No free-forever plan; Free live demo and custom pilot access upon request (0-day self-serve trial) |
+| **IDEXX Animana** | Cloud-based veterinary practice-management system with clinical records, workflow management, scheduling, invoicing, reporting and integration with diagnostic services. | Starts at ~€120 – €150/month (~$130 – $160/month base practice tier) | No free-forever plan; Free guided product tour and trial demo account upon request (0-day self-serve trial) |
+| **DaySmart Vet** | Cloud veterinary practice-management software supporting scheduling, patient management, reminders, payments, reporting and practice administration. | Starts at $116/month (Essential tier for solo practitioners) | 14-day free trial with full feature access including scheduling, patient charts, and communications; no free-forever plan |
+| **PetDesk** | Veterinary client-engagement platform focused on appointment booking, reminders, communications, wellness and pet-owner engagement. It is more client-engagement oriented than a complete PIMS. | Starts at $249/month (Core client engagement package, month-to-month) | No free-forever plan; Free consultation demo with live portal preview (0-day self-serve trial) |
+| **Shepherd** | Cloud veterinary practice-management platform designed for modern companion-animal practices with medical records, scheduling, communications, billing and workflow management. | Starts at $299/month (1 doctor base tier; +$99/month per additional doctor) | Free interactive sandbox trial environment and live demo upon request (0-day public self-serve trial); no free-forever plan |
+| **Vetspire** | Cloud veterinary practice-management platform offering medical records, scheduling, billing, inventory, client communication, reporting and multi-location management. | Starts at ~$349/month per full-time DVM (clinical core tier) | No free-forever plan; Free guided demo and consultative pilot environment (0-day self-serve trial for core PIMS) |
+| **Covetrus Pulse** | Cloud-oriented veterinary practice-management ecosystem from Covetrus integrating clinical, administrative and practice-management workflows. | Starts at ~$250 – $350/month (base cloud vOS subscription tier per practice) | No free-forever plan; Free guided workflow demo and tailored migration assessment (0-day self-serve trial) |
+| **Hippo Manager** | Veterinary practice-management software providing scheduling, patient records, billing, inventory, reminders and reporting. | Starts at ~$299/month (historical baseline for up to 6 users; now integrated into Shepherd) | No free-forever plan; Free demo and migration trial to Shepherd platform (0-day standalone self-serve trial) |
+| **ImproMed** | Veterinary practice-management technology associated with Covetrus, supporting clinical and operational workflows for veterinary practices. | Starts at ~$5,000 one-time base license + ~$150–$300/month support & maintenance package | No free-forever plan; Free guided sales demonstration and architectural walkthrough (0-day self-serve trial) |
+| **VetBlue** | Cloud veterinary practice-management platform focused on practice workflows, patient records, scheduling and administrative functions. | Starts at ~$97/month (base single-user practice tier) | 30-day free trial upon signup/consultation with full cloud practice access; no free-forever plan |
+| **Vetport** | Veterinary practice-management software providing clinical records, scheduling, billing, inventory, client management and reporting. | Starts at $199 – $229/month (Solo/Standard clinic tier) | 14-day free trial with core EMR, scheduling, and billing features; no free-forever plan |
+| **Digitail AI** | AI-oriented veterinary workflow capabilities integrated into Digitail's broader PIMS ecosystem, aimed at reducing administrative work and improving clinical documentation. | Starts at $289/month (bundled with Digitail Core / AI add-on tier) | No free-forever plan; Free interactive AI demonstration and trial pilot within Digitail demo environment (0-day self-serve trial) |
 
 Open-Source GitHub Projects
 
