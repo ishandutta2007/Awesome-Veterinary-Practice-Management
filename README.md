@@ -109,6 +109,8 @@ Below are open-source veterinary and animal-health repositories, sorted in desce
   - 🤖 Official code release for VetTag: improving automated veterinary clinical diagnosis coding and SOAP record classification via large language models.
 - **[VetClaw](https://github.com/OpenVet-Projects/VetClaw)** [![GitHub stars](https://img.shields.io/github/stars/OpenVet-Projects/VetClaw?style=social&color=white)](https://github.com/OpenVet-Projects/VetClaw/stargazers)
   - 🦾 The open-source veterinary AI skill library containing 50+ species-aware clinical tools, openFDA pharmaceutical reference clients, and diagnostic workflows.
+- **[vetlab-reconcile](https://github.com/jason11758/vetlab-reconcile)** [![GitHub stars](https://img.shields.io/github/stars/jason11758/vetlab-reconcile?style=social&color=white)](https://github.com/jason11758/vetlab-reconcile/stargazers)
+  - Zero-dependency MIT CLI and library for reconciling veterinary reference-lab invoice CSVs (IDEXX, Antech, Zoetis) against PIMS billing exports, paired with an open CC-BY-4.0 lab and PIMS reconciliation kit at [VetLabMatch](https://vetlabmatch.com/resources/vet-lab-reconciliation-kit).
 
 ---
 
